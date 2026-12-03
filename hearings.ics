@@ -8,24 +8,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:1462179@nyc-council-calendar
-DTSTAMP:20261112T150000Z
-DTSTART:20261112T150000Z
-DTEND:20261112T160000Z
-SUMMARY:NYC Council - Committee on Veterans
-LOCATION:250 Broadway - 8th Floor - Hearing Room 2 VOTE*
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1462179&GUID=7B015215-BFF0-4917-87EF-FFFCD20F5FC1&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1462179&GUID=7B
- 015215-BFF0-4917-87EF-FFFCD20F5FC1&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1462180@nyc-council-calendar
 DTSTAMP:20261112T153000Z
 DTSTART:20261112T153000Z
@@ -360,7 +342,7 @@ DTSTAMP:20261119T163000Z
 DTSTART:20261119T163000Z
 DTEND:20261119T173000Z
 SUMMARY:NYC Council - Bronx Delegation of the New York City Council
-LOCATION:Committee Room - City Hall
+LOCATION:Committee Room - City Hall VOTE
 DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
  tail.aspx?ID=1466362&GUID=A58B8427-22D0-4377-ADCC-89E58C60AF9C&Options=in
  fo|&Search=\nEnd time is a placeholder.
@@ -1045,24 +1027,6 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1460417@nyc-council-calendar
-DTSTAMP:20261210T180000Z
-DTSTART:20261210T180000Z
-DTEND:20261210T190000Z
-SUMMARY:NYC Council - Committee on Consumer and Worker Protection
-LOCATION:250 Broadway - 8th Floor - Hearing Room 2
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1460417&GUID=7053F855-6C11-4C42-BDD0-5946F1A168BF&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1460417&GUID=70
- 53F855-6C11-4C42-BDD0-5946F1A168BF&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1461418@nyc-council-calendar
 DTSTAMP:20261210T180000Z
 DTSTART:20261210T180000Z
@@ -1151,6 +1115,24 @@ DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
  fo|&Search=\nEnd time is a placeholder.
 URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1462445&GUID=BD
  43C760-8CB2-42D2-B2AE-396D57A59712&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1471064@nyc-council-calendar
+DTSTAMP:20261211T180000Z
+DTSTART:20261211T180000Z
+DTEND:20261211T190000Z
+SUMMARY:NYC Council - Committee on Consumer and Worker Protection
+LOCATION:250 Broadway - 8th Floor - Hearing Room 2
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1471064&GUID=68005029-620C-4800-B529-1A010603514E&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1471064&GUID=68
+ 005029-620C-4800-B529-1A010603514E&Options=info|&Search=
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hearing tomorrow
