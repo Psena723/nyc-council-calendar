@@ -8,24 +8,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:1460929@nyc-council-calendar
-DTSTAMP:20261112T160000Z
-DTSTART:20261112T160000Z
-DTEND:20261112T170000Z
-SUMMARY:NYC Council - Committee on Finance
-LOCATION:250 Broadway - 8th Floor - Hearing Room 1 VOTE*
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1460929&GUID=873E5611-2F8A-468D-BA4E-0DAEF9A780F6&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1460929&GUID=87
- 3E5611-2F8A-468D-BA4E-0DAEF9A780F6&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1462735@nyc-council-calendar
 DTSTAMP:20261112T183000Z
 DTSTART:20261112T183000Z
@@ -1036,7 +1018,7 @@ DTSTART:20261211T150000Z
 DTEND:20261211T160000Z
 SUMMARY:NYC Council - Committee on Health
 LOCATION:250 Broadway - 8th Floor - Hearing Room 3 Jointly with the Commit
- tee on Hospitals.
+ tee on Hospitals and the Committee on Technology.
 DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
  tail.aspx?ID=1462444&GUID=BEFD48F8-6EC8-4D34-A441-36C457AF298F&Options=in
  fo|&Search=\nEnd time is a placeholder.
@@ -1055,12 +1037,31 @@ DTSTART:20261211T150000Z
 DTEND:20261211T160000Z
 SUMMARY:NYC Council - Committee on Hospitals
 LOCATION:250 Broadway - 8th Floor - Hearing Room 3 Jointly with the Commit
- tee on Health
+ tee on Health and the Committee on Technology
 DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
  tail.aspx?ID=1462445&GUID=BD43C760-8CB2-42D2-B2AE-396D57A59712&Options=in
  fo|&Search=\nEnd time is a placeholder.
 URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1462445&GUID=BD
  43C760-8CB2-42D2-B2AE-396D57A59712&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1473481@nyc-council-calendar
+DTSTAMP:20261211T150000Z
+DTSTART:20261211T150000Z
+DTEND:20261211T160000Z
+SUMMARY:NYC Council - Committee on Technology
+LOCATION:250 Broadway - 8th Floor - Hearing Room 3 Jointly with the Commit
+ tee on Health and the Committee on Hospitals
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1473481&GUID=907B3062-92FF-4B19-A3DF-200BCB4AC84C&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1473481&GUID=90
+ 7B3062-92FF-4B19-A3DF-200BCB4AC84C&Options=info|&Search=
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hearing tomorrow
