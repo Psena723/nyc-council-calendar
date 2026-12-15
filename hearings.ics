@@ -8,62 +8,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:1461482@nyc-council-calendar
-DTSTAMP:20261119T153000Z
-DTSTART:20261119T153000Z
-DTEND:20261119T163000Z
-SUMMARY:NYC Council - Committee on Rules\, Privileges\, Elections\, Standa
- rds and Ethics
-LOCATION:250 Broadway - 8th Floor - Hearing Room 1 VOTE*
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1461482&GUID=72C509C1-A323-4FC0-A7E1-7F3EF17F43BE&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1461482&GUID=72
- C509C1-A323-4FC0-A7E1-7F3EF17F43BE&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1463558@nyc-council-calendar
-DTSTAMP:20261119T153000Z
-DTSTART:20261119T153000Z
-DTEND:20261119T163000Z
-SUMMARY:NYC Council - Committee on Governmental Operations\, State & Feder
- al Legislation
-LOCATION:250 Broadway - 8th Floor - Hearing Room 2 VOTE*
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1463558&GUID=C8279A72-06DA-4CC3-8A76-25A6A86BE515&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1463558&GUID=C8
- 279A72-06DA-4CC3-8A76-25A6A86BE515&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1463560@nyc-council-calendar
-DTSTAMP:20261119T153000Z
-DTSTART:20261119T153000Z
-DTEND:20261119T163000Z
-SUMMARY:NYC Council - Committee on Women and Gender Equity
-LOCATION:250 Broadway - 8th Floor - Hearing Room 3 VOTE*
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1463560&GUID=332D26F0-613D-4DEE-9B05-DF21D21C8DA8&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1463560&GUID=33
- 2D26F0-613D-4DEE-9B05-DF21D21C8DA8&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1455568@nyc-council-calendar
 DTSTAMP:20261119T160000Z
 DTSTART:20261119T160000Z
@@ -93,24 +37,6 @@ DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
  fo|&Search=\nEnd time is a placeholder.
 URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1463557&GUID=54
  CFA860-1379-4233-A196-D6DA8ADBB4F8&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1463561@nyc-council-calendar
-DTSTAMP:20261119T160000Z
-DTSTART:20261119T160000Z
-DTEND:20261119T170000Z
-SUMMARY:NYC Council - Committee on Health
-LOCATION:250 Broadway - 8th Floor - Hearing Room 2 VOTE*
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1463561&GUID=4871E797-E5CC-4665-A5B9-4AA436BCFD06&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1463561&GUID=48
- 71E797-E5CC-4665-A5B9-4AA436BCFD06&Options=info|&Search=
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hearing tomorrow
@@ -1208,6 +1134,78 @@ DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
  fo|&Search=\nEnd time is a placeholder.
 URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1475216&GUID=FB
  705DC6-0261-4CA4-B698-9C9B9A400F17&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1476229@nyc-council-calendar
+DTSTAMP:20261217T150000Z
+DTSTART:20261217T150000Z
+DTEND:20261217T160000Z
+SUMMARY:NYC Council - Committee on Health
+LOCATION:250 Broadway - 8th Floor - Hearing Room 3 VOTE*
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1476229&GUID=E5717089-1950-4592-83E3-85A0D15E8543&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1476229&GUID=E5
+ 717089-1950-4592-83E3-85A0D15E8543&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1476228@nyc-council-calendar
+DTSTAMP:20261217T153000Z
+DTSTART:20261217T153000Z
+DTEND:20261217T163000Z
+SUMMARY:NYC Council - Committee on Aging
+LOCATION:250 Broadway - 8th Floor - Hearing Room 3 VOTE*
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1476228&GUID=4265F667-8D85-478C-8834-E7E28B693DC8&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1476228&GUID=42
+ 65F667-8D85-478C-8834-E7E28B693DC8&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1476230@nyc-council-calendar
+DTSTAMP:20261217T153000Z
+DTSTART:20261217T153000Z
+DTEND:20261217T163000Z
+SUMMARY:NYC Council - Committee on Consumer and Worker Protection
+LOCATION:250 Broadway - 8th Floor - Hearing Room 2 VOTE*
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1476230&GUID=B965D82E-C7CD-4FEF-9AAB-23735157A82E&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1476230&GUID=B9
+ 65D82E-C7CD-4FEF-9AAB-23735157A82E&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1476231@nyc-council-calendar
+DTSTAMP:20261217T153000Z
+DTSTART:20261217T153000Z
+DTEND:20261217T163000Z
+SUMMARY:NYC Council - Committee on Children and Youth
+LOCATION:250 Broadway - 8th Floor - Hearing Room 1 VOTE*
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1476231&GUID=20FCC061-EA0F-413B-8D95-A0533BAE67EE&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1476231&GUID=20
+ FCC061-EA0F-413B-8D95-A0533BAE67EE&Options=info|&Search=
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hearing tomorrow
