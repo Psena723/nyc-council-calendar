@@ -8,24 +8,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:1455568@nyc-council-calendar
-DTSTAMP:20261119T160000Z
-DTSTART:20261119T160000Z
-DTEND:20261119T170000Z
-SUMMARY:NYC Council - Committee on Finance
-LOCATION:Committee Room - City Hall VOTE
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1455568&GUID=F1DDA7FE-9DA8-4374-86C7-B1219DF7F609&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1455568&GUID=F1
- DDA7FE-9DA8-4374-86C7-B1219DF7F609&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1463562@nyc-council-calendar
 DTSTAMP:20261119T161500Z
 DTSTART:20261119T161500Z
@@ -1424,6 +1406,24 @@ DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
  fo|&Search=\nEnd time is a placeholder.
 URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1463551&GUID=D4
  558BBA-33EF-4D27-96D0-D18EE594C6C0&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1477549@nyc-council-calendar
+DTSTAMP:20270128T150000Z
+DTSTART:20270128T150000Z
+DTEND:20270128T160000Z
+SUMMARY:NYC Council - Committee on Higher Education
+LOCATION:250 Broadway - 8th Floor - Hearing Room 1
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1477549&GUID=D890138F-72DA-442F-ACA9-A34B453CC2D0&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1477549&GUID=D8
+ 90138F-72DA-442F-ACA9-A34B453CC2D0&Options=info|&Search=
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hearing tomorrow
