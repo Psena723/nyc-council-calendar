@@ -1250,17 +1250,17 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1418199@nyc-council-calendar
+UID:1477215@nyc-council-calendar
 DTSTAMP:20261217T183000Z
 DTSTART:20261217T183000Z
 DTEND:20261217T193000Z
 SUMMARY:NYC Council - City Council Stated Meeting
 LOCATION:Council Chambers - City Hall
 DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1418199&GUID=D910E40A-87A1-46F3-9B71-09D6989D9D20&Options=in
+ tail.aspx?ID=1477215&GUID=66DD9EC1-1BC3-430C-887A-BF33DEA456A6&Options=in
  fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1418199&GUID=D9
- 10E40A-87A1-46F3-9B71-09D6989D9D20&Options=info|&Search=
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1477215&GUID=66
+ DD9EC1-1BC3-430C-887A-BF33DEA456A6&Options=info|&Search=
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hearing tomorrow
