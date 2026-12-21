@@ -8,62 +8,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:1465732@nyc-council-calendar
-DTSTAMP:20261119T183000Z
-DTSTART:20261119T183000Z
-DTEND:20261119T193000Z
-SUMMARY:NYC Council - City Council Stated Meeting
-LOCATION:Council Chambers - City Hall
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1465732&GUID=D1B2684F-11C9-4839-AB56-DEA080753F14&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1465732&GUID=D1
- B2684F-11C9-4839-AB56-DEA080753F14&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1462505@nyc-council-calendar
-DTSTAMP:20261120T143000Z
-DTSTART:20261120T143000Z
-DTEND:20261120T153000Z
-SUMMARY:NYC Council - Committee on Housing and Buildings
-LOCATION:Council Chambers - City Hall Jointly with the Committee on Fire a
- nd Emergency Management
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1462505&GUID=C482A033-E01F-43CA-8649-0C9F0B598FAF&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1462505&GUID=C4
- 82A033-E01F-43CA-8649-0C9F0B598FAF&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1462506@nyc-council-calendar
-DTSTAMP:20261120T143000Z
-DTSTART:20261120T143000Z
-DTEND:20261120T153000Z
-SUMMARY:NYC Council - Committee on Fire and Emergency Management
-LOCATION:Council Chambers - City Hall Jointly with the Committee on Housin
- g and Buildings.
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1462506&GUID=7EE785AD-C6A6-47AD-9654-FA3231B7ECC6&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1462506&GUID=7E
- E785AD-C6A6-47AD-9654-FA3231B7ECC6&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1457117@nyc-council-calendar
 DTSTAMP:20261120T150000Z
 DTSTART:20261120T150000Z
@@ -1287,6 +1231,44 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:1477776@nyc-council-calendar
+DTSTAMP:20270112T150000Z
+DTSTART:20270112T150000Z
+DTEND:20270112T160000Z
+SUMMARY:NYC Council - Committee on Public Safety
+LOCATION:Council Chambers - City Hall Jointly with the Committee on Transp
+ ortation and Infrastructure.
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1477776&GUID=63567B0C-71A4-4414-BE05-0233B91EFB81&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1477776&GUID=63
+ 567B0C-71A4-4414-BE05-0233B91EFB81&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1477792@nyc-council-calendar
+DTSTAMP:20270112T150000Z
+DTSTART:20270112T150000Z
+DTEND:20270112T160000Z
+SUMMARY:NYC Council - Committee on Transportation and Infrastructure
+LOCATION:Council Chambers - City Hall Jointly with the Committee on Public
+  Safety
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1477792&GUID=35AD1407-BAC3-46F9-AC83-740B4A29C294&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1477792&GUID=35
+ AD1407-BAC3-46F9-AC83-740B4A29C294&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:1471310@nyc-council-calendar
 DTSTAMP:20270112T160000Z
 DTSTART:20270112T160000Z
@@ -1316,6 +1298,25 @@ DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
  fo|&Search=\nEnd time is a placeholder.
 URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1468656&GUID=7F
  5D4B7C-2B95-4169-A28F-03DD225AD016&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1484561@nyc-council-calendar
+DTSTAMP:20270120T160000Z
+DTSTART:20270120T160000Z
+DTEND:20270120T170000Z
+SUMMARY:NYC Council - Subcommittee on Landmarks\, Public Sitings\, Resilie
+ ncy and Dispositions
+LOCATION:250 Broadway - 8th Floor - Hearing Room 3
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1484561&GUID=DB50AE43-5259-44DC-9B04-B50B0DD026D9&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1484561&GUID=DB
+ 50AE43-5259-44DC-9B04-B50B0DD026D9&Options=info|&Search=
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hearing tomorrow
