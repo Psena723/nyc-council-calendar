@@ -45,25 +45,6 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1462321@nyc-council-calendar
-DTSTAMP:20261120T150000Z
-DTSTART:20261120T150000Z
-DTEND:20261120T160000Z
-SUMMARY:NYC Council - Committee on Consumer and Worker Protection
-LOCATION:250 Broadway - 8th Floor - Hearing Room 2 Jointly with the Commit
- tee on Oversight and Investigations
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1462321&GUID=7991BFC5-988D-4079-AEAD-8B2DC2FEEE37&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1462321&GUID=79
- 91BFC5-988D-4079-AEAD-8B2DC2FEEE37&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1460605@nyc-council-calendar
 DTSTAMP:20261124T150000Z
 DTSTART:20261124T150000Z
@@ -1287,24 +1268,6 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1468656@nyc-council-calendar
-DTSTAMP:20270114T180000Z
-DTSTART:20270114T180000Z
-DTEND:20270114T190000Z
-SUMMARY:NYC Council - Subcommittee on Early Childhood Education
-LOCATION:250 Broadway - 8th Floor - Hearing Room 1
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1468656&GUID=7F5D4B7C-2B95-4169-A28F-03DD225AD016&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1468656&GUID=7F
- 5D4B7C-2B95-4169-A28F-03DD225AD016&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1484561@nyc-council-calendar
 DTSTAMP:20270120T160000Z
 DTSTART:20270120T160000Z
@@ -1389,6 +1352,24 @@ DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
  fo|&Search=\nEnd time is a placeholder.
 URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1463551&GUID=D4
  558BBA-33EF-4D27-96D0-D18EE594C6C0&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1485009@nyc-council-calendar
+DTSTAMP:20270127T150000Z
+DTSTART:20270127T150000Z
+DTEND:20270127T160000Z
+SUMMARY:NYC Council - Subcommittee on Early Childhood Education
+LOCATION:250 Broadway - 8th Floor - Hearing Room 1
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1485009&GUID=F91C026D-38C4-4165-B530-1414DBC2A4CB&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1485009&GUID=F9
+ 1C026D-38C4-4165-B530-1414DBC2A4CB&Options=info|&Search=
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hearing tomorrow
