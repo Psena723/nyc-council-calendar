@@ -8,157 +8,6 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT4H
 X-PUBLISHED-TTL:PT4H
 BEGIN:VEVENT
-UID:1457117@nyc-council-calendar
-DTSTAMP:20261120T150000Z
-DTSTART:20261120T150000Z
-DTEND:20261120T160000Z
-SUMMARY:NYC Council - Committee on Immigration
-LOCATION:250 Broadway - 8th Floor - Hearing Room 1
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1457117&GUID=9DB89032-A28D-4577-AEAE-AD76927AC070&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1457117&GUID=9D
- B89032-A28D-4577-AEAE-AD76927AC070&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1460605@nyc-council-calendar
-DTSTAMP:20261124T150000Z
-DTSTART:20261124T150000Z
-DTEND:20261124T160000Z
-SUMMARY:NYC Council - Committee on Parks and Recreation
-LOCATION:250 Broadway - 8th Floor - Hearing Room 1 Jointly with the Commit
- tee on Disabilities
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1460605&GUID=B82C883F-663B-412F-BE92-55029241E238&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1460605&GUID=B8
- 2C883F-663B-412F-BE92-55029241E238&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1460606@nyc-council-calendar
-DTSTAMP:20261124T150000Z
-DTSTART:20261124T150000Z
-DTEND:20261124T160000Z
-SUMMARY:NYC Council - Committee on Disabilities
-LOCATION:250 Broadway - 8th Floor - Hearing Room 1 Jointly with the Commit
- tee on Parks and Recreation.
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1460606&GUID=467BA8C8-725E-4EFD-8A0A-59A621F50F16&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1460606&GUID=46
- 7BA8C8-725E-4EFD-8A0A-59A621F50F16&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1455577@nyc-council-calendar
-DTSTAMP:20261124T170000Z
-DTSTART:20261124T170000Z
-DTEND:20261124T180000Z
-SUMMARY:NYC Council - Subcommittee on Landmarks\, Public Sitings\, Resilie
- ncy and Dispositions
-LOCATION:250 Broadway - 8th Floor - Hearing Room 3
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1455577&GUID=FA32791D-BA65-422D-B94F-7E30F066E28A&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1455577&GUID=FA
- 32791D-BA65-422D-B94F-7E30F066E28A&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1460164@nyc-council-calendar
-DTSTAMP:20261130T150000Z
-DTSTART:20261130T150000Z
-DTEND:20261130T160000Z
-SUMMARY:NYC Council - Committee on Health
-LOCATION:Council Chambers - City Hall Jointly with the Committee on Immigr
- ation and the Committee on Women and Gender Equity
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1460164&GUID=412DF3B2-2CB2-41DF-AB21-C27374A9A0C6&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1460164&GUID=41
- 2DF3B2-2CB2-41DF-AB21-C27374A9A0C6&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1460165@nyc-council-calendar
-DTSTAMP:20261130T150000Z
-DTSTART:20261130T150000Z
-DTEND:20261130T160000Z
-SUMMARY:NYC Council - Committee on Immigration
-LOCATION:Council Chambers - City Hall Jointly with the Committee on Health
-  and the Committee on Women and Gender Equity.
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1460165&GUID=47F8FE5E-2B09-4CA7-88D2-E7ACB2819FA0&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1460165&GUID=47
- F8FE5E-2B09-4CA7-88D2-E7ACB2819FA0&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1460166@nyc-council-calendar
-DTSTAMP:20261130T150000Z
-DTSTART:20261130T150000Z
-DTEND:20261130T160000Z
-SUMMARY:NYC Council - Committee on Women and Gender Equity
-LOCATION:Council Chambers - City Hall Jointly with the Committee on Immigr
- ation and the Committee on Health
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1460166&GUID=F1F1823C-8DD4-42EA-8248-740D6CC2B3E2&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1460166&GUID=F1
- F1823C-8DD4-42EA-8248-740D6CC2B3E2&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:1463805@nyc-council-calendar
-DTSTAMP:20261201T160000Z
-DTSTART:20261201T160000Z
-DTEND:20261201T170000Z
-SUMMARY:NYC Council - Subcommittee on Landmarks\, Public Sitings\, Resilie
- ncy and Dispositions
-LOCATION:250 Broadway - 8th Floor - Hearing Room 3 VOTE*
-DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1463805&GUID=2DD6CC42-0D1D-4A63-A1C1-002B4AD9868D&Options=in
- fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1463805&GUID=2D
- D6CC42-0D1D-4A63-A1C1-002B4AD9868D&Options=info|&Search=
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Hearing tomorrow
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1463804@nyc-council-calendar
 DTSTAMP:20261201T163000Z
 DTSTART:20261201T163000Z
@@ -1231,17 +1080,55 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1471310@nyc-council-calendar
-DTSTAMP:20270112T160000Z
-DTSTART:20270112T160000Z
-DTEND:20270112T170000Z
+UID:1485752@nyc-council-calendar
+DTSTAMP:20270113T160000Z
+DTSTART:20270113T160000Z
+DTEND:20270113T170000Z
 SUMMARY:NYC Council - Subcommittee on Zoning and Franchises
 LOCATION:250 Broadway - 8th Floor - Hearing Room 3
 DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1471310&GUID=9E6812B6-D997-4FC2-8ED3-73EF002FA791&Options=in
+ tail.aspx?ID=1485752&GUID=D8A03233-AAC1-4764-91C8-143C26FDBD50&Options=in
  fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1471310&GUID=9E
- 6812B6-D997-4FC2-8ED3-73EF002FA791&Options=info|&Search=
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1485752&GUID=D8
+ A03233-AAC1-4764-91C8-143C26FDBD50&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1486077@nyc-council-calendar
+DTSTAMP:20270114T180000Z
+DTSTART:20270114T180000Z
+DTEND:20270114T190000Z
+SUMMARY:NYC Council - Committee on Immigration
+LOCATION:250 Broadway - 8th Floor - Hearing Room 3 Jointly with the Commit
+ tee on Public Housing
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1486077&GUID=692FCB87-C49A-4E2B-9678-D145F799C28C&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1486077&GUID=69
+ 2FCB87-C49A-4E2B-9678-D145F799C28C&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1486078@nyc-council-calendar
+DTSTAMP:20270114T180000Z
+DTSTART:20270114T180000Z
+DTEND:20270114T190000Z
+SUMMARY:NYC Council - Committee on Public Housing
+LOCATION:250 Broadway - 8th Floor - Hearing Room 3 Jointly with the Commit
+ tee on Immigration.
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1486078&GUID=5B00DDEF-6210-4C7B-8A6A-BB07ABE46E35&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1486078&GUID=5B
+ 00DDEF-6210-4C7B-8A6A-BB07ABE46E35&Options=info|&Search=
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hearing tomorrow
@@ -1376,6 +1263,24 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:1485753@nyc-council-calendar
+DTSTAMP:20270127T160000Z
+DTSTART:20270127T160000Z
+DTEND:20270127T170000Z
+SUMMARY:NYC Council - Subcommittee on Zoning and Franchises
+LOCATION:250 Broadway - 8th Floor - Hearing Room 3
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1485753&GUID=AF043A18-28A3-4BD1-94C9-6D105378C4B7&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1485753&GUID=AF
+ 043A18-28A3-4BD1-94C9-6D105378C4B7&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:1477549@nyc-council-calendar
 DTSTAMP:20270128T150000Z
 DTSTART:20270128T150000Z
@@ -1487,6 +1392,25 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:1485715@nyc-council-calendar
+DTSTAMP:20270203T180000Z
+DTSTART:20270203T180000Z
+DTEND:20270203T190000Z
+SUMMARY:NYC Council - Committee on Cultural Affairs\, Libraries and Intern
+ ational Relations
+LOCATION:250 Broadway - 8th Floor - Hearing Room 1
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1485715&GUID=78E9D478-43CA-4BCA-85AF-CD70CE99D13B&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1485715&GUID=78
+ E9D478-43CA-4BCA-85AF-CD70CE99D13B&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:1463552@nyc-council-calendar
 DTSTAMP:20270204T183000Z
 DTSTART:20270204T183000Z
@@ -1505,18 +1429,35 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1478989@nyc-council-calendar
-DTSTAMP:20270209T150000Z
-DTSTART:20270209T150000Z
-DTEND:20270209T160000Z
-SUMMARY:NYC Council - Committee on Cultural Affairs\, Libraries and Intern
- ational Relations
-LOCATION:250 Broadway - 8th Floor - Hearing Room 1
+UID:1485756@nyc-council-calendar
+DTSTAMP:20270223T160000Z
+DTSTART:20270223T160000Z
+DTEND:20270223T170000Z
+SUMMARY:NYC Council - Subcommittee on Zoning and Franchises
+LOCATION:250 Broadway - 8th Floor - Hearing Room 3
 DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
- tail.aspx?ID=1478989&GUID=95AE72B6-2F61-4E3D-A2EC-E3B7CA2BD842&Options=in
+ tail.aspx?ID=1485756&GUID=8EA360DC-8BE1-413A-B4C4-2F7DBB8797DA&Options=in
  fo|&Search=\nEnd time is a placeholder.
-URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1478989&GUID=95
- AE72B6-2F61-4E3D-A2EC-E3B7CA2BD842&Options=info|&Search=
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1485756&GUID=8E
+ A360DC-8BE1-413A-B4C4-2F7DBB8797DA&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1485795@nyc-council-calendar
+DTSTAMP:20270223T163000Z
+DTSTART:20270223T163000Z
+DTEND:20270223T173000Z
+SUMMARY:NYC Council - Committee on Land Use
+LOCATION:250 Broadway - 8th Floor - Hearing Room 3
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1485795&GUID=8DE2C943-9B98-45C0-9710-A2EDB8C56514&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1485795&GUID=8D
+ E2C943-9B98-45C0-9710-A2EDB8C56514&Options=info|&Search=
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hearing tomorrow
@@ -1535,6 +1476,42 @@ DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
  fo|&Search=\nEnd time is a placeholder.
 URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1463553&GUID=F5
  2F4C7E-AB43-4833-A937-30A1B1E0283C&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1485755@nyc-council-calendar
+DTSTAMP:20270309T160000Z
+DTSTART:20270309T160000Z
+DTEND:20270309T170000Z
+SUMMARY:NYC Council - Subcommittee on Zoning and Franchises
+LOCATION:250 Broadway - 8th Floor - Hearing Room 3
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1485755&GUID=7DADCF93-24D1-43E6-A38A-C84C05AE481E&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1485755&GUID=7D
+ ADCF93-24D1-43E6-A38A-C84C05AE481E&Options=info|&Search=
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hearing tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1485811@nyc-council-calendar
+DTSTAMP:20270309T163000Z
+DTSTART:20270309T163000Z
+DTEND:20270309T173000Z
+SUMMARY:NYC Council - Committee on Land Use
+LOCATION:250 Broadway - 8th Floor - Hearing Room 3
+DESCRIPTION:Details and agenda: https://legistar.council.nyc.gov/MeetingDe
+ tail.aspx?ID=1485811&GUID=A886269F-B688-4A93-8793-05709D9829EF&Options=in
+ fo|&Search=\nEnd time is a placeholder.
+URL:https://legistar.council.nyc.gov/MeetingDetail.aspx?ID=1485811&GUID=A8
+ 86269F-B688-4A93-8793-05709D9829EF&Options=info|&Search=
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Hearing tomorrow
